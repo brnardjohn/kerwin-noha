@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding and responsive viewport settings -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bernard John J. Futolan | Personal Profile</title>
+  <meta
+    name="description"
+    content="Personal profile website for Bernard John J. Futolan, Computer Science student at Sultan Kudarat State University."
+  />
+
+  <!-- Google Fonts: Barlow Condensed for bold headings and Plus Jakarta Sans for clean body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External CSS stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       HEADER & NAVIGATION BAR
+       Sticky top bar with brand name, section links, and mobile menu
+  ========================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo">BERNARD</a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#achievements">Achievements</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">Let's Connect</a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Responsive Mobile Navigation Drawer -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: HOME (HERO SECTION)
+         Displays oversized red BERNARD typography, introduction,
+         welcome message, and portrait on the right
+    ========================================================== -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <!-- Oversized Red Typography -->
+        <div class="hero-banner">
+          <p class="hero-oversized">BERNARD</p>
+        </div>
+
+        <!-- Two-Column Split Layout -->
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">
+              BERNARD JOHN
+              <span>J. FUTOLAN</span>
+            </h1>
+            <p class="hero-subtitle">
+              Computer Science Student | Aspiring Software Engineer
+            </p>
+
+            <div class="hero-paragraphs">
+              <p>
+                Hello! I'm Bernard John J. Futolan, an 18-year-old Computer Science student from
+                Norala, South Cotabato. I enjoy learning about technology, exploring programming,
+                and discovering new ways to solve problems. I'm currently developing my skills and
+                working toward my dream of becoming a Software Engineer.
+              </p>
+              <p class="welcome-note">
+                Welcome to my personal portfolio! I'm glad you're here. This website is a little
+                introduction to who I am, my educational journey, my interests, and the dreams
+                I'm working hard to achieve. Feel free to explore and get to know me!
+              </p>
+            </div>
+
+            <div class="hero-buttons">
+              <a href="#about" class="btn btn-primary">Get to Know Me</a>
+              <a href="#contact" class="btn btn-outline">Let's Connect</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Actual Portrait Image -->
+          <div class="hero-portrait-wrap reveal">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <figure class="portrait-frame">
+              <img
+                src="images/profile.jpg"
+                alt="Portrait of Bernard John J. Futolan wearing a black suit"
+              />
+              <figcaption class="portrait-caption">
+                <span>Norala, South Cotabato</span>
+                <span class="dot" aria-hidden="true">&middot;</span>
+                <span>SKSU Computer Science</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Quick Personal Facts Strip -->
+        <div class="facts-strip">
+          <div class="fact-item">
+            <p class="fact-label">Age</p>
+            <p class="fact-value">18 Years Old</p>
+          </div>
+          <div class="fact-item">
+            <p class="fact-label">Address</p>
+            <p class="fact-value">Norala, South Cotabato</p>
+          </div>
+          <div class="fact-item">
+            <p class="fact-label">Course &amp; University</p>
+            <p class="fact-value">BS Computer Science &middot; SKSU</p>
+          </div>
+          <div class="fact-item">
+            <p class="fact-label">Career Goal</p>
+            <p class="fact-value accent-red">Software Engineer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: ABOUT ME
+         Personal background and career dream statement
+    ========================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Section 02 &middot; Personal Background</p>
+            <h2 class="section-title">GET TO KNOW ME</h2>
+          </div>
+          <p class="section-meta">Bernard John J. Futolan &middot; Philippines</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story card reveal">
+            <p>
+              I come from a humble family of seven, and as the eldest child, I carry a big dream
+              of creating a better future for myself and my family.
+            </p>
+            <p class="muted">
+              Growing up in a simple family has taught me to appreciate opportunities, become
+              responsible, and keep moving forward despite challenges.
+            </p>
+            <p class="muted">
+              I'm a relaxed, easygoing, and flexible person. I try to stay calm and avoid
+              unnecessary stress, even when dealing with deadlines and responsibilities.
+            </p>
+            <p>
+              I believe that success comes from patience, determination, and continuous learning.
+              My journey is still beginning, but I am committed to improving myself and reaching my
+              goals.
+            </p>
+          </div>
+
+          <aside class="dream-panel reveal">
+            <div>
+              <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+              <h3 class="dream-title">MY DREAM: TO BECOME A SOFTWARE ENGINEER.</h3>
+              <p class="dream-text">
+                I want to become a Software Engineer who can create useful applications, solve
+                real-world problems, and use technology to make people's lives easier.
+              </p>
+            </div>
+            <p class="dream-footer">
+              Sultan Kudarat State University &middot; BS Computer Science
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: EDUCATIONAL BACKGROUND
+         Timeline with red icons from Elementary to College
+    ========================================================== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Section 03 &middot; Academic Path</p>
+            <h2 class="section-title">MY EDUCATIONAL JOURNEY</h2>
+          </div>
+          <p class="section-meta">Elementary through University</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Elementary -->
+          <article class="timeline-item card reveal">
+            <div class="timeline-marker">
+              <span class="step-num">01</span>
+              <div class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 22v-4a2 2 0 1 0-4 0v4" />
+                  <path d="m18 10 4 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8l4-2" />
+                  <path d="M18 5v17" />
+                  <path d="m4 6 8-4 8 4" />
+                  <path d="M6 5v17" />
+                  <circle cx="12" cy="9" r="2" />
+                </svg>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <p class="timeline-meta">
+                <span class="accent-red">Elementary</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Primary Education</span>
+              </p>
+              <h3 class="timeline-school">Tomas V. Balayon Sr. Elementary School</h3>
+              <p class="timeline-desc">
+                Built strong early academic habits, curiosity for learning, and consistent
+                dedication that led to graduating as Grade 6 Valedictorian.
+              </p>
+            </div>
+          </article>
+
+          <!-- Junior and Senior High School -->
+          <article class="timeline-item card reveal">
+            <div class="timeline-marker">
+              <span class="step-num">02</span>
+              <div class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <p class="timeline-meta">
+                <span class="accent-red">Junior and Senior High School</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Secondary Education</span>
+              </p>
+              <h3 class="timeline-school">Norala National High School</h3>
+              <p class="timeline-desc">
+                Strengthened discipline, teamwork, and analytical skills while earning With High
+                Honors recognition continuously from Grade 9 to Grade 12.
+              </p>
+            </div>
+          </article>
+
+          <!-- College -->
+          <article class="timeline-item card reveal">
+            <div class="timeline-marker">
+              <span class="step-num">03</span>
+              <div class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <p class="timeline-meta">
+                <span class="accent-red">College</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Currently Studying</span>
+              </p>
+              <h3 class="timeline-school">Sultan Kudarat State University</h3>
+              <p class="timeline-desc">
+                Bachelor of Science in Computer Science (Currently Studying). Developing
+                foundational programming logic, Python skills, and software engineering principles.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: SKILLS
+         Two categories: Technical Skills and Personal Skills
+    ========================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Section 04 &middot; Growing Capabilities</p>
+            <h2 class="section-title">MY SKILLS AND ABILITIES</h2>
+          </div>
+          <p class="section-meta">Technical Foundations &amp; Personal Strengths</p>
+        </div>
+
+        <div class="skills-columns">
+          <!-- Technical Skills Column -->
+          <div>
+            <div class="category-bar">
+              <h3>TECHNICAL SKILLS</h3>
+              <span>04 Core Areas</span>
+            </div>
+
+            <div class="skills-grid">
+              <article class="skill-card card reveal">
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="4 17 10 11 4 5" />
+                      <line x1="12" x2="20" y1="19" y2="19" />
+                    </svg>
+                  </div>
+                  <span class="skill-stage">Foundation</span>
+                </div>
+                <h4>Basic Python</h4>
+                <p>Writing foundational scripts using variables, conditions, loops, and simple functions.</p>
+                <div class="skill-meter" aria-label="Skill progress 2 of 3">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span></span>
+                </div>
+              </article>
+
+              <article class="skill-card card reveal">
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="16 18 22 12 16 6" />
+                      <polyline points="8 6 2 12 8 18" />
+                    </svg>
+                  </div>
+                  <span class="skill-stage">Foundation</span>
+                </div>
+                <h4>Basic Programming</h4>
+                <p>Understanding core syntax, readable code structure, and beginner debugging habits.</p>
+                <div class="skill-meter" aria-label="Skill progress 2 of 3">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span></span>
+                </div>
+              </article>
+
+              <article class="skill-card card reveal">
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="4" y="4" width="16" height="16" rx="2" />
+                      <rect x="9" y="9" width="6" height="6" />
+                    </svg>
+                  </div>
+                  <span class="skill-stage">Developing</span>
+                </div>
+                <h4>Programming Logic</h4>
+                <p>Breaking problems down into clear step-by-step instructions and logical flows.</p>
+                <div class="skill-meter" aria-label="Skill progress 2 of 3">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span></span>
+                </div>
+              </article>
+
+              <article class="skill-card card reveal">
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="3" width="20" height="14" rx="2" />
+                      <line x1="8" x2="16" y1="21" y2="21" />
+                      <line x1="12" x2="12" y1="17" y2="21" />
+                    </svg>
+                  </div>
+                  <span class="skill-stage">Solid Base</span>
+                </div>
+                <h4>Basic Computer Skills</h4>
+                <p>Navigating operating systems, file organization, and everyday digital tools efficiently.</p>
+                <div class="skill-meter" aria-label="Skill progress 3 of 3">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span class="active"></span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Personal Skills Column -->
+          <div>
+            <div class="category-bar">
+              <h3>PERSONAL SKILLS</h3>
+              <span>04 Soft Strengths</span>
+            </div>
+
+            <div class="skills-grid">
+              <article class="skill-card card reveal">
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                      <path d="M3 3v5h5" />
+                      <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                      <path d="M16 16h5v5" />
+                    </svg>
+                  </div>
+                  <span class="skill-stage">Strength</span>
+                </div>
+                <h4>Adaptability</h4>
+                <p>Adjusting calmly to new lessons, tools, and changing situations without unnecessary stress.</p>
+                <div class="skill-meter" aria-label="Skill progress 3 of 3">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span class="active"></span>
+                </div>
+              </article>
+
+              <article class="skill-card card reveal">
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+                      <path d="M9 18h6" />
+                      <path d="M10 22h4" />
+                    </svg>
+                  </div>
+                  <span class="skill-stage">Developing</span>
+                </div>
+                <h4>Problem Solving</h4>
+                <p>Approaching challenges patiently and testing practical ways to move forward.</p>
+                <div class="skill-meter" aria-label="Skill progress 3 of 3">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span class="active"></span>
+                </div>
+              </article>
+
+              <article class="skill-card card reveal">
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                  </div>
+                  <span class="skill-stage">Strength</span>
+                </div>
+                <h4>Teamwork</h4>
+                <p>Collaborating respectfully with classmates and contributing reliably in group tasks.</p>
+                <div class="skill-meter" aria-label="Skill progress 3 of 3">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span class="active"></span>
+                </div>
+              </article>
+
+              <article class="skill-card card reveal">
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10" />
+                      <polyline points="12 6 12 12 16 14" />
+                    </svg>
+                  </div>
+                  <span class="skill-stage">Developing</span>
+                </div>
+                <h4>Time Management</h4>
+                <p>Balancing university coursework, deadlines, and family responsibilities steadily.</p>
+                <div class="skill-meter" aria-label="Skill progress 3 of 3">
+                  <span class="active"></span>
+                  <span class="active"></span>
+                  <span class="active"></span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: HOBBIES AND INTERESTS
+         3 visual cards with icons
+    ========================================================== -->
+    <section id="hobbies" class="section section-alt">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="section-kicker">Section 05 &middot; Interests &amp; Downtime</p>
+            <h2 class="section-title">THINGS I ENJOY</h2>
+          </div>
+          <p class="section-intro">
+            Outside academics, I enjoy listening to music, playing online games, and watching
+            movies. These activities help me relax, recharge, and enjoy my free time.
+          </p>
+        </div>
+
+        <div class="hobbies-grid">
+          <article class="hobby-card card reveal">
+            <div class="hobby-top">
+              <div class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+                </svg>
+              </div>
+              <span class="hobby-num">01</span>
+            </div>
+            <p class="hobby-sub">Focus &amp; Relaxation</p>
+            <h3>Listening to Music</h3>
+            <p>
+              Music helps me unwind after classes, stay calm while studying, and keep a positive
+              mindset throughout the day.
+            </p>
+            <div class="music-player" aria-label="Music player">
+              <audio id="hobby-audio" preload="metadata">
+                <source src="music.mp3" type="audio/mpeg">
+                Your browser does not support audio playback.
+              </audio>
+              <div class="music-player-row">
+                <button type="button" id="music-toggle" class="music-toggle" aria-label="Play music" aria-pressed="false">
+                  <span id="music-toggle-icon" aria-hidden="true">&#9654;</span>
+                  <span id="music-toggle-label">Play music</span>
+                </button>
+                <span id="music-status" class="music-status" role="status" aria-live="polite">Ready to play</span>
+              </div>
+              <label class="music-volume-label" for="music-volume">Volume</label>
+              <input id="music-volume" class="music-volume" type="range" min="0" max="1" step="0.05" value="0.7">
+              <p class="music-note">Add your song as <strong>music.mp3</strong> beside index.html.</p>
+            </div>
+          </article>
+
+          <article class="hobby-card card reveal">
+            <div class="hobby-top">
+              <div class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="6" x2="10" y1="12" y2="12" />
+                  <line x1="8" x2="8" y1="10" y2="14" />
+                  <line x1="15" x2="15.01" y1="13" y2="13" />
+                  <line x1="18" x2="18.01" y1="11" y2="11" />
+                  <rect width="20" height="12" x="2" y="6" rx="2" />
+                </svg>
+              </div>
+              <span class="hobby-num">02</span>
+            </div>
+            <p class="hobby-sub">Strategy &amp; Teamwork</p>
+            <h3>Playing Online Games</h3>
+            <p>
+              Online games give me a fun way to connect with friends, sharpen quick thinking, and
+              recharge during breaks.
+            </p>
+          </article>
+
+          <article class="hobby-card card reveal">
+            <div class="hobby-top">
+              <div class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect width="18" height="18" x="3" y="3" rx="2" />
+                  <path d="M7 3v18" />
+                  <path d="M3 7.5h4" />
+                  <path d="M3 12h18" />
+                  <path d="M3 16.5h4" />
+                  <path d="M17 3v18" />
+                  <path d="M17 7.5h4" />
+                  <path d="M17 16.5h4" />
+                </svg>
+              </div>
+              <span class="hobby-num">03</span>
+            </div>
+            <p class="hobby-sub">Stories &amp; Perspective</p>
+            <h3>Watching Movies</h3>
+            <p>
+              Watching great films lets me relax, enjoy compelling storytelling, and take a
+              meaningful break from screen work.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: ACHIEVEMENTS
+         Academic honors highlight cards
+    ========================================================== -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="section-kicker">Section 06 &middot; Academic Honors</p>
+            <h2 class="section-title">MY ACHIEVEMENTS</h2>
+          </div>
+          <p class="section-intro">
+            Every achievement represents hard work, dedication, and the effort I have invested in
+            my education. These accomplishments inspire me to keep learning and aiming higher.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card card reveal">
+            <div class="achievement-top">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                  <path d="M4 22h16" />
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                </svg>
+              </div>
+              <span>Elementary Honor</span>
+            </div>
+            <h3>Grade 6 Valedictorian</h3>
+            <p class="achievement-school">Tomas V. Balayon Sr. Elementary School</p>
+            <p class="achievement-desc">
+              Graduated at the top of the elementary class through consistent effort, curiosity,
+              and gratitude for every learning opportunity.
+            </p>
+          </article>
+
+          <article class="achievement-card card reveal">
+            <div class="achievement-top">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <span>High School Honors</span>
+            </div>
+            <h3>With High Honors from Grade 9 to Grade 12</h3>
+            <p class="achievement-school">Norala National High School</p>
+            <p class="achievement-desc">
+              Maintained strong academic standing across four consecutive years of Junior and
+              Senior High School.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: CONTACT INFORMATION
+         Clickable email (mailto) and social media links in new tabs
+    ========================================================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="section-kicker">Section 07 &middot; Contact Information</p>
+            <h2 class="section-title">LET'S CONNECT!</h2>
+            <p class="contact-message">
+              Thank you for visiting my personal portfolio! I'm always open to learning, meeting new
+              people, and connecting with others who share an interest in technology. Feel free to
+              reach out!
+            </p>
+            <p class="contact-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Norala, South Cotabato, Philippines</span>
+            </p>
+          </div>
+
+          <div class="contact-links reveal">
+            <!-- Clickable Email (mailto) -->
+            <a href="mailto:bernardjohnfutolan@sksu.edu.ph" class="contact-card card">
+              <div class="contact-card-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email Address</span>
+                  <span class="contact-value">bernardjohnfutolan@sksu.edu.ph</span>
+                </div>
+              </div>
+              <span class="arrow-icon" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <!-- Clickable Facebook Link (New Tab) -->
+            <a
+              href="https://www.facebook.com/share/1Gf4Up1TiS/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card card"
+            >
+              <div class="contact-card-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M22 12.07C22 6.51 17.52 2 12 2S2 6.51 2 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.9h2.78l-.44 2.9h-2.34V22c4.78-.75 8.43-4.91 8.43-9.93Z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Facebook</span>
+                  <span class="contact-value">Bernard John</span>
+                </div>
+              </div>
+              <span class="arrow-icon" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <!-- Clickable Instagram Link (New Tab) -->
+            <a
+              href="https://www.instagram.com/b3rry_nard?jplx=MWQwNGxvc3lvOGZkeQ=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card card"
+            >
+              <div class="contact-card-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Instagram</span>
+                  <span class="contact-value">@b3rry_nard</span>
+                </div>
+              </div>
+              <span class="arrow-icon" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Bernard John J. Futolan. All Rights Reserved.</p>
+      <p>Bachelor of Science in Computer Science &middot; Sultan Kudarat State University</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button (Controlled by script.js) -->
+  <button
+    type="button"
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Back to top"
+  >
+    &uarr;
+  </button>
+
+  <!-- External JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
